@@ -1,0 +1,97 @@
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --accent: #38bdf8;
+}
+
+.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --accent: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--card);
+  color: var(--text);
+}
+
+#addTask {
+  width: 44px;
+  background: var(--accent);
+  font-size: 1.4rem;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.focus {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.timer {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.progress {
+  margin-top: 30px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: var(--card);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+}

@@ -1,0 +1,16 @@
+.task {
+  background: var(--card);
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.task.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
